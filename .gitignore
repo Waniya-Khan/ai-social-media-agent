@@ -1,0 +1,36 @@
+
+# Local backup copy
+main - Copy.py
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Temporary campaign images
+.pending_*.jpg
+
+# Generated campaign images
+generated_images/
+
+# Runtime output files
+approval.json
+approved_posts.json
+posts.json
+evaluation.json
+
+# Temporary files
+*.log
+# Local backup and historical test results
+main - Copy.py
+test_results_first_run.json

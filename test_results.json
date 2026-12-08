@@ -1,0 +1,568 @@
+{
+    "total_tests": 10,
+    "passed": 10,
+    "failed_or_errors": 0,
+    "pass_rate": 100.0,
+    "results": [
+        {
+            "test_number": 1,
+            "idea": "Introduce our latest Pakistani traditional clothing collection.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 358,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 142,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 496,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 2,
+            "idea": "Highlight the beauty of embroidered three-piece suits.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 388,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 143,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 369,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 3,
+            "idea": "Showcase elegant dupattas and their detailed designs.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 232,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 129,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 254,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 4,
+            "idea": "Promote traditional outfits suitable for family gatherings.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 245,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 212,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 296,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 5,
+            "idea": "Introduce a collection inspired by timeless Eastern fashion.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 387,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 185,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 291,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 6,
+            "idea": "Highlight the refined embroidery and fabric details of our dresses.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 268,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 212,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 563,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 7,
+            "idea": "Showcase elegant outfits for festive occasions.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 266,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 178,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 383,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 8,
+            "idea": "Introduce beautiful traditional clothing for everyday elegance.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 300,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 167,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 338,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 9,
+            "idea": "Highlight the variety and sophistication of our clothing collection.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 540,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 200,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 716,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        },
+        {
+            "test_number": 10,
+            "idea": "Encourage customers to explore the latest collection at Khadejah Collection.",
+            "status": "PASS",
+            "evaluation": {
+                "brand": "Khadejah Collection",
+                "overall_passed": true,
+                "platform_results": {
+                    "linkedin": {
+                        "character_count": 395,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "x": {
+                        "character_count": 161,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    },
+                    "instagram": {
+                        "character_count": 290,
+                        "checks": {
+                            "post_exists": true,
+                            "platform_length": true,
+                            "banned_words": true,
+                            "call_to_action": true
+                        },
+                        "passed": true,
+                        "tone_review": "MANUAL REVIEW REQUIRED",
+                        "warnings": [
+                            "Review brand tone and natural writing manually."
+                        ],
+                        "issues": []
+                    }
+                }
+            }
+        }
+    ]
+}

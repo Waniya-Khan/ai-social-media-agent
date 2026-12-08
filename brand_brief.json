@@ -1,0 +1,26 @@
+
+{
+    "brand_name": "Khadejah Collection",
+    "business_type": "Online clothing retail",
+    "website": "https://khadejahcollection.com",
+    "target_audience": "People interested in original branded clothing and fashion",
+    "products": "Original branded dresses and clothing collections",
+    "brand_personality": [
+        "Elegant",
+        "Trustworthy",
+        "Welcoming"
+    ],
+    "tone": "Friendly, professional and sophisticated",
+    "writing_style": "Simple, attractive and natural English",
+    "call_to_action": [
+        "Explore our collection",
+        "Shop now",
+        "Visit our website"
+    ],
+    "words_to_avoid": [
+        "Cheap",
+        "Fake",
+        "Guaranteed",
+        "Unbelievable"
+    ]
+}
