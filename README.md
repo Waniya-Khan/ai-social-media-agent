@@ -50,6 +50,9 @@ The main goal is to make social media content creation easier while keeping the 
 
 ### Generated Campaign Image
 
+## 6. Project Screenshots
+### Khadejah Collection Campaign
+
 ![Khadejah Collection Campaign](screenshots/khadejah_campaign_20261209_022141_408431655.jpg)
 
 ### Additional Campaign Images
