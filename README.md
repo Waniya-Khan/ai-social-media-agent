@@ -243,13 +243,7 @@ Instead of accepting weak posts, the application attempts to improve posts that 
 - Add scheduling and direct social media publishing.
 - Improve website content extraction.
 
-## 14. Demo Video
-
-**Project demonstration:** [Add your demo video link here]
-
-The video will demonstrate the complete workflow, including input, post generation, evaluation, automatic improvement, image generation, and human approval.
-
-## 15. Author
+## 14. Author
 
 **Project:** AI Social Media Agent  
 **Brand:** Khadejah Collection  
