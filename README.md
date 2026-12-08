@@ -45,27 +45,19 @@ The main goal is to make social media content creation easier while keeping the 
 9. Posts and the image are sent to a human for approval.
 10. Approved posts are saved. Rejected posts do not proceed.
 
-## 5. Project Workflow
 
-![Project Workflow](screenshots/project-workflow.png)
-
-## 6. Project Screenshots
-
-### Generated Social Media Posts
-
-![Generated Posts](screenshots/generated-posts.png)
-
-### Evaluation Results
-
-![Evaluation Results](screenshots/evaluation-results.png)
-
-### Human Approval Email
-
-![Approval Email](screenshots/approval-email.png)
+## 5. Project Screenshots
 
 ### Generated Campaign Image
 
-![Campaign Image](screenshots/campaign-image.png)
+![Khadejah Collection Campaign](screenshots/khadejah_campaign_20261209_022141_408431655.jpg)
+
+### Additional Campaign Images
+
+![Campaign Image 1](screenshots/khadejah_campaign.jpg)
+
+![Campaign Image 2](screenshots/khadejah_campaign_20261209_015011_637130061.jpg)
+
 
 ## 7. Installation and Setup
 
