@@ -244,3 +244,9 @@ Instead of accepting weak posts, the application attempts to improve posts that 
 **Project:** AI Social Media Agent  
 **Brand:** Khadejah Collection  
 **Language:** Python
+
+## 15. Demo Video
+
+Watch the complete project demonstration:
+
+[Click here to watch the AI Social Media Agent demo](https://www.loom.com/share/83dc42ad7d894c9fb0699388c626e1f2)
