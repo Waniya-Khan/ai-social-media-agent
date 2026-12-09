@@ -71,12 +71,8 @@ Follow these steps to run the project on a new computer.
 
 Install Python 3.10 or a compatible version supported by the project dependencies.
 
-### Step 2: Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/Waniya-Khan/ai-social-media-agent.git
 cd ai-social-media-agent
-```
 
 ### Step 3: Create a Virtual Environment
 
@@ -103,6 +99,8 @@ Create a `.env` file in the project folder.
 Add your own API and email configuration using the variable names and format provided in `.env.example`.
 
 Never upload your real API keys or email passwords to GitHub.
+Copy-Item .env.example .env
+notepad .env
 
 ### Step 6: Run the Application
 
